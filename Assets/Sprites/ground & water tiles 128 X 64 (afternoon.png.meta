@@ -1,0 +1,1619 @@
+fileFormatVersion: 2
+guid: ad3cd88e831916347b5596876df7bf01
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1016
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dafae0fec069df43a9da7bb60a59de1
+      internalID: 848760776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 984
+        width: 128
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c52fad98620643041a7adbea2c537124
+      internalID: -1262468091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 984
+        width: 128
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d2188079c60b3c41a55b1cfc79f6719
+      internalID: -1408261484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_3
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1016
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37ef8a398540ed04c85030275f0db4d9
+      internalID: -700948490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_4
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1016
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 554e610f8ef48eb4ea4764ab6b03d625
+      internalID: 586202745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_5
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1016
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aca081113d3a484db337efdee7972b6
+      internalID: 1719409447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 951
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fa62bcf8db557c45a796a64ea6f9e5d
+      internalID: -1131737856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_7
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 872
+        width: 128
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37a7c9bc20b750a4996756686ad7002f
+      internalID: 1249063438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_8
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 872
+        width: 128
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d0be41e7ff3fd74ebadeb6f76347d81
+      internalID: 157334076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_9
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 951
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a01429c514fa884faacd036f8b2be99
+      internalID: 838892369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_10
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 951
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 666f22089cdf3134e874eec654ddfb7a
+      internalID: -1030176268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_11
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 951
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d88d019cd40878346a74bb77b9573973
+      internalID: -1997480943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 886
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c96da2035cc12b49a2bb23fd72ee670
+      internalID: -1215861904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_13
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 886
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 077e0fca03f9bfb48b2d875a22abaddd
+      internalID: 1525139450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_14
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 886
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61efd20330280f145b5d7fa28ed4afe4
+      internalID: 203290932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 886
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d54aee3f2a87f34fbf85e1340ecf066
+      internalID: -1508389608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 821
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec161a4d906829408eb98d387a50f6d
+      internalID: 1267903827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_17
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 821
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6add83551906ded40a895e451e845f51
+      internalID: 1103380694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_18
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 821
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f4c95d99aae52a409da273d6281650f
+      internalID: 434287117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_19
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 821
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 981cd7ca7ddaa0240a0c50fecd3a5dc4
+      internalID: -1605109234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 756
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 351b0c184649e1c4086cca9e81de958e
+      internalID: 1968619731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_21
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 756
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a66314dd33bce64390ac9be9b9f4ef2
+      internalID: 1529365009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_22
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 756
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c2e028e1c87c6c468cf5cdc18b75a3d
+      internalID: 1033895763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_23
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 756
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 553b0384bd18977479bd0392a0b8238a
+      internalID: 1862097563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 691
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c5311cac97a9e046a3607c77d134d47
+      internalID: 1243232388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_25
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 691
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17f1cb9910bcb294b9d72b296b990d55
+      internalID: 1292391581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_26
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 691
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9476737ce6ea11349be037537cb42df7
+      internalID: 307355049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_27
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 691
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b04ec0846f8e674da08ab4b6b3a5966
+      internalID: 216929402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 626
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b202f7c635af098468f2fbee26e9bcce
+      internalID: 437899680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_29
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 626
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee207a564b529af459b316b374fd70eb
+      internalID: 1150496292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_30
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 626
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54c604076655281409826afb3309163b
+      internalID: -2057379940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_31
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 626
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39fd4c24f82bcdc48ba7ca4b5af574f8
+      internalID: -2074795131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 561
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fca02d1be0a8ac448ac01ac9c99cd1fe
+      internalID: -906624879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_33
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 561
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12620d6a18b238a45b778c8d2c08ae68
+      internalID: 1390398519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_34
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 561
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1908e723ddb28f54e8a15e26b45d9c12
+      internalID: -1863485315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_35
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 561
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6d70bd0e25254c458eacb4f166c2313
+      internalID: -1887848604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 496
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb4ca4d5cb5890d439d1ee0e2e38cc88
+      internalID: 334886629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_37
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 496
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f875c4aeb19254641a0badf32e5d0a30
+      internalID: 1104596199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_38
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 496
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4220818bc1986664ead87578a21e9138
+      internalID: 123369444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_39
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 496
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed30be08d44023e499f6c4c9fd379080
+      internalID: 1069344833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 431
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 558f02a9b7c4d2c4b8a46bc1740f7ee6
+      internalID: 1120495570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_41
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 431
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8a22726a8f21f1419aae4924ee67685
+      internalID: -1008923737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_42
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 431
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b51f08d80d19740947bdd7f39784ed
+      internalID: 2031308458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_43
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 431
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d391ad1c7c8eaf741b4a725e77ebcbdd
+      internalID: 1959596796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 366
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4162c717755555a4ab776c461a2d3dc0
+      internalID: -527301240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_45
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 366
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21400898730bbde4d893ab618e2685cc
+      internalID: 104849996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_46
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 366
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e84b212eea9117e4c86ebc765299cf9f
+      internalID: -792053887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_47
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 366
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82966f420977a0a43ab9daef02c0255b
+      internalID: 310653439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 301
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c92f2d94c2d574c9777cce9383ec42
+      internalID: -700685853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_49
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 301
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fc342c8aad0d2c4684b08bcaff0d67a
+      internalID: -218290330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_50
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 301
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbb52842ef1704842bdfcef9e865eb32
+      internalID: 982409467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_51
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 301
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf2e2525f4bddcf46976a2d3b5dade3b
+      internalID: 133928486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 236
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbbdf98a089a0d249a66beed533d805d
+      internalID: 1979412169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_53
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 236
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daa545421d360f345b7427ec9887de64
+      internalID: 1238287264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_54
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 236
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4f793e250a129e4c8c9d38047a77da8
+      internalID: 1421760735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_55
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 236
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 852ff1c38889b3748951b1080303fa24
+      internalID: 498498488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 171
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f50b5cea034fc6d4d8ec504aa5a95662
+      internalID: -178689064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_57
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 171
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aefdabeb91bcf1b41a21a9c2da90fe95
+      internalID: -1050846293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_58
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 171
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59e7acc27706a394e94532a6b2b96632
+      internalID: -1024738085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_59
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 171
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6db2fae033e79df4cbd12e56bbc031f4
+      internalID: 1068790922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 106
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2721e2ff69c0604f9ae7f18f632ac29
+      internalID: 1289186120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_61
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 106
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c743a28e7f66a249a0dc608eb100151
+      internalID: 192693392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_62
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 106
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad8d686d5eb1be94eb6ca7156f81de1c
+      internalID: 238563911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_63
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 106
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04079ebf6e41d914fb84a001d4948560
+      internalID: 1973256528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 41
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1e010288a0bf7d40a2ca80e66356d17
+      internalID: -1306766135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_65
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 41
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c667b72af1093804582c5af1cb95c9bf
+      internalID: 824586918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_66
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 41
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c31e210c584acd4409e28fa46399db36
+      internalID: -393949673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground & water tiles 128 X 64 (afternoon_67
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 41
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a7bbebe047d4fc4c9363922052d8d50
+      internalID: 755284951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      ground & water tiles 128 X 64 (afternoon_7: 1249063438
+      ground & water tiles 128 X 64 (afternoon_59: 1068790922
+      ground & water tiles 128 X 64 (afternoon_61: 192693392
+      ground & water tiles 128 X 64 (afternoon_44: -527301240
+      ground & water tiles 128 X 64 (afternoon_2: -1408261484
+      ground & water tiles 128 X 64 (afternoon_6: -1131737856
+      ground & water tiles 128 X 64 (afternoon_17: 1103380694
+      ground & water tiles 128 X 64 (afternoon_29: 1150496292
+      ground & water tiles 128 X 64 (afternoon_41: -1008923737
+      ground & water tiles 128 X 64 (afternoon_16: 1267903827
+      ground & water tiles 128 X 64 (afternoon_9: 838892369
+      ground & water tiles 128 X 64 (afternoon_20: 1968619731
+      ground & water tiles 128 X 64 (afternoon_40: 1120495570
+      ground & water tiles 128 X 64 (afternoon_45: 104849996
+      ground & water tiles 128 X 64 (afternoon_60: 1289186120
+      ground & water tiles 128 X 64 (afternoon_39: 1069344833
+      ground & water tiles 128 X 64 (afternoon_36: 334886629
+      ground & water tiles 128 X 64 (afternoon_62: 238563911
+      ground & water tiles 128 X 64 (afternoon_21: 1529365009
+      ground & water tiles 128 X 64 (afternoon_10: -1030176268
+      ground & water tiles 128 X 64 (afternoon_58: -1024738085
+      ground & water tiles 128 X 64 (afternoon_12: -1215861904
+      ground & water tiles 128 X 64 (afternoon_25: 1292391581
+      ground & water tiles 128 X 64 (afternoon_5: 1719409447
+      ground & water tiles 128 X 64 (afternoon_56: -178689064
+      ground & water tiles 128 X 64 (afternoon_48: -700685853
+      ground & water tiles 128 X 64 (afternoon_49: -218290330
+      ground & water tiles 128 X 64 (afternoon_13: 1525139450
+      ground & water tiles 128 X 64 (afternoon_15: -1508389608
+      ground & water tiles 128 X 64 (afternoon_34: -1863485315
+      ground & water tiles 128 X 64 (afternoon_51: 133928486
+      ground & water tiles 128 X 64 (afternoon_33: 1390398519
+      ground & water tiles 128 X 64 (afternoon_54: 1421760735
+      ground & water tiles 128 X 64 (afternoon_23: 1862097563
+      ground & water tiles 128 X 64 (afternoon_50: 982409467
+      ground & water tiles 128 X 64 (afternoon_18: 434287117
+      ground & water tiles 128 X 64 (afternoon_67: 755284951
+      ground & water tiles 128 X 64 (afternoon_3: -700948490
+      ground & water tiles 128 X 64 (afternoon_22: 1033895763
+      ground & water tiles 128 X 64 (afternoon_53: 1238287264
+      ground & water tiles 128 X 64 (afternoon_32: -906624879
+      ground & water tiles 128 X 64 (afternoon_63: 1973256528
+      ground & water tiles 128 X 64 (afternoon_28: 437899680
+      ground & water tiles 128 X 64 (afternoon_64: -1306766135
+      ground & water tiles 128 X 64 (afternoon_24: 1243232388
+      ground & water tiles 128 X 64 (afternoon_47: 310653439
+      ground & water tiles 128 X 64 (afternoon_46: -792053887
+      ground & water tiles 128 X 64 (afternoon_27: 216929402
+      ground & water tiles 128 X 64 (afternoon_42: 2031308458
+      ground & water tiles 128 X 64 (afternoon_57: -1050846293
+      ground & water tiles 128 X 64 (afternoon_1: -1262468091
+      ground & water tiles 128 X 64 (afternoon_8: 157334076
+      ground & water tiles 128 X 64 (afternoon_35: -1887848604
+      ground & water tiles 128 X 64 (afternoon_0: 848760776
+      ground & water tiles 128 X 64 (afternoon_11: -1997480943
+      ground & water tiles 128 X 64 (afternoon_30: -2057379940
+      ground & water tiles 128 X 64 (afternoon_37: 1104596199
+      ground & water tiles 128 X 64 (afternoon_52: 1979412169
+      ground & water tiles 128 X 64 (afternoon_55: 498498488
+      ground & water tiles 128 X 64 (afternoon_14: 203290932
+      ground & water tiles 128 X 64 (afternoon_66: -393949673
+      ground & water tiles 128 X 64 (afternoon_4: 586202745
+      ground & water tiles 128 X 64 (afternoon_38: 123369444
+      ground & water tiles 128 X 64 (afternoon_43: 1959596796
+      ground & water tiles 128 X 64 (afternoon_65: 824586918
+      ground & water tiles 128 X 64 (afternoon_19: -1605109234
+      ground & water tiles 128 X 64 (afternoon_31: -2074795131
+      ground & water tiles 128 X 64 (afternoon_26: 307355049
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

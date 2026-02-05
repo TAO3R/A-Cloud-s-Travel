@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Sky_3x3
+  - Sky_2x2
+  - Sky_1x1
+  - Ground_3x3
+  - Ground_2x2
+  - Ground_1x1
+  - Wind
+  - Charge
+  - Rock
+  - Steam
+  - DefaultCloud
+  - ThunderCloud
+  - ThunderStorm
+  - Cumulonimbus
+  - Pool
+  - Fire
+  - Windmill
+  - House
+  - Tree
+  - TreeOnFire
+  - HouseOnFire
+  - BrokenWindmill
+  - sounds
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - cloud
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Cloud
+    uniqueID: 1296315249
+    locked: 0
+  - name: UI
+    uniqueID: 2602315427
+    locked: 0
+  - name: loaing
+    uniqueID: 2836177043
+    locked: 0
